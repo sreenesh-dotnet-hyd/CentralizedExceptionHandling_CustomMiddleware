@@ -1,0 +1,6 @@
+@CentralizedExceptionHandling_CustomMiddleware_HostAddress = http://localhost:5085
+
+GET {{CentralizedExceptionHandling_CustomMiddleware_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
